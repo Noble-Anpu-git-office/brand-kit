@@ -1,0 +1,9 @@
+# Default owner
+* @Versed-RepoMan
+
+# Business-critical assets
+/docs/legal/ @Versed-RepoMan
+/docs/ip/ @Versed-RepoMan
+/prompts/ @Versed-RepoMan
+/agent-rules/ @Versed-RepoMan
+/.github/ @Versed-RepoMan
